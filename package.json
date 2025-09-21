@@ -10,10 +10,12 @@
   },
   "dependencies": {
     "ai": "^3.4.7",
-    "@ai-sdk/google": "^0.0.52"
+    "@ai-sdk/google": "^0.0.52",
+    "zod": "^3.22.4"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "@types/node": "^20.0.0"
   },
   "keywords": ["ai", "gemini", "vercel-ai-sdk", "typescript", "bun"],
   "author": "",
