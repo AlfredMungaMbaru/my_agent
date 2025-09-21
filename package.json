@@ -1,0 +1,21 @@
+{
+  "name": "my-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Simple AI Agent using TypeScript, Bun, Vercel AI SDK, and Gemini",
+  "main": "index.ts",
+  "scripts": {
+    "dev": "bun run index.ts",
+    "start": "bun run index.ts"
+  },
+  "dependencies": {
+    "ai": "^3.4.7",
+    "@ai-sdk/google": "^0.0.52"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "keywords": ["ai", "gemini", "vercel-ai-sdk", "typescript", "bun"],
+  "author": "",
+  "license": "MIT"
+}
